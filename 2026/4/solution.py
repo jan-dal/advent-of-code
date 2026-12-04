@@ -53,3 +53,4 @@ def run(ex):
 
 print(run(parse(test)))
 print(run(parse(raw_input)))
+print(run(parse(raw_input.replace('\n', ''))))
